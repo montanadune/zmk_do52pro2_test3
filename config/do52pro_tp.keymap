@@ -62,8 +62,8 @@
 
         lower_layer {
             bindings = <
-&bootloader      &kp F10   &kp F9     &kp F8    &kp F7    &kp F6
-&mms MS_LOG        &kp N0    &kp N9     &kp N8    &kp N7    &kp N6
+&bootloader      &U_MSS_RESET   &kp F9     &kp F8    &kp F7    &kp F6
+&mms MS_LOG        &mms MS_LOG    &kp N9     &kp N8    &kp N7    &kp N6
 &kp APOS         &kp BSPC  &kp RIGHT  &kp UP    &kp DOWN  &kp LEFT
 &kp RIGHT_SHIFT  &kp SQT   &kp GRAVE  &kp BSLH  &kp RBKT  &kp LBKT
 &trans           &trans                         &trans    &trans
