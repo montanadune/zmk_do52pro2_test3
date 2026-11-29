@@ -61,7 +61,8 @@
 
     &mouse_ps2 {
       status = "okay";
-      tp-sensitivity = <30>;   // ★45 -> 75: センサーの基本感度を実用レベルまで引き上げ
+      rst-gpios = <&gpio0 2 GPIO_ACTIVE_HIGH>;
+      tp-sensitivity = <45>;   // ★45 -> 75: センサーの基本感度を実用レベルまで引き上げ
       tp-neg-inertia = <3>;
       disable-clicking;
     };
